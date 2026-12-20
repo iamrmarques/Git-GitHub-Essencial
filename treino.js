@@ -31,7 +31,7 @@ if (media >= 7) {
 ///
 
 
-let opcao = 3
+let opcao = 1
   switch(opcao) {
 case 1: 
     console.log("Saldo Positivo")
